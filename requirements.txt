@@ -1,0 +1,2 @@
+# No external dependencies — stdlib only.
+# Python >= 3.10 is required (for X | Y union type syntax).
